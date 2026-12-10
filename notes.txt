@@ -1,0 +1,7 @@
+to change code following steps need to be taken 
+
+change code --> git push --> ec2 git pull --> container stop --> image build--> run container
+
+so we use cicd pipelines
+
+cicd folder
